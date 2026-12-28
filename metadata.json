@@ -1,0 +1,6 @@
+{
+  "name": "Не клікай",
+  "description": "Веселий додаток із кнопкою, яка вмовляє не натискати її до 100 кліків та ховає секретну ачівку на 101-му натисканні.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
